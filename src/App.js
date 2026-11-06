@@ -2,6 +2,7 @@
 import { useState } from "react";
 import Card from "./component/ui/Card";
 import Form from "./component/ui/Form";
+import Post from "./component/ui/Post";
 
 
 function App() {
@@ -44,6 +45,8 @@ function App() {
           <li key={index}>{user}</li>
         ))}
       </ul>
+
+      <Post />
     </>
   );
 }
